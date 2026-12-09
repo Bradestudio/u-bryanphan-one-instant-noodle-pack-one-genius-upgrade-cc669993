@@ -3,6 +3,10 @@
 Writes the one-sentence noodle upgrade to entry.txt in
 MAKEFUN_OUTPUT_DIR (fallback /output). Deterministic, stdlib only,
 no network, no clock, no file reads outside this repository.
+
+The single upgrade is the jammy soft-boiled egg: the one move every
+ramen shop uses, doable at home in six and a half minutes, whose
+golden yolk turns plain broth silky and restaurant-grade.
 """
 
 import os
